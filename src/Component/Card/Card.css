@@ -1,0 +1,12 @@
+#card{
+    height: 180px;
+    width: 220px;
+    border: 1px solid black;
+    margin: 70px;
+    margin-left: 200px;
+    background-color: white;
+    
+}
+body{
+    background-color: rgb(241, 15, 15)
+}

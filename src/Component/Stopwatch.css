@@ -1,0 +1,53 @@
+.cantainer{
+    width:20PX;
+    margin: auto;
+    text-align: center;
+    border-radius: 1px solid black;
+    
+}
+.a{
+    background-color: rgb(33, 93, 33);
+    margin:5px ;
+    width: 60px;
+    height: 22px;
+    color: white;
+    border-radius: 3px;
+  
+    text-align: center;
+    font-size:10PX;
+    
+}
+.b{
+    background-color: rgb(14, 5, 19);
+    margin: 5px;
+    width: 60px;
+    height: 22px;
+    color: white;
+    border-radius: 3px;
+    text-align: center;
+    font-size:10PX;
+}
+.c{
+    background-color: rgb(163, 39, 11);
+    margin: 5px;
+    width: 60px;
+    height: 22px;
+    color: white;
+    border-radius: 3px;
+    text-align: center;
+    font-size:10PX;
+}
+h2{
+    text-align: center;
+    padding: 10px;
+
+}
+h1{
+    font-size: 15px;
+    text-align: center;
+}
+.time{
+margin-left: 50px;
+margin:30px;
+padding-left: 40px;
+}
